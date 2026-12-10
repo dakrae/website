@@ -3,8 +3,8 @@ import { getCollection } from 'astro:content';
 const entries = (await getCollection('collaborations')).sort(
   (a, b) => a.data.order - b.data.order
 );
-const chips = ['var(--lavender)', 'var(--turquoise)', 'var(--pink)', 'var(--yellow)'];
-const tints = ['#E4DCF8', '#B4F4E9', '#FCC4DE', '#F7FFA8'];
+const chips = ['var(--lavender)', 'var(--turquoise)', 'var(--pink)', 'var(--yellow)', 'var(--violet)'];
+const tints = ['#E4DCF8', '#B4F4E9', '#FCC4DE', '#F7FFA8', '#D8C8F6'];
 ---
 <section id="collaborations">
   <div class="wrap">
@@ -44,7 +44,7 @@ const tints = ['#E4DCF8', '#B4F4E9', '#FCC4DE', '#F7FFA8'];
   section { padding: 100px 32px 0; }
   .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
     gap: 20px;
   }
   .card {

@@ -75,6 +75,7 @@ export const site = {
     { name: 'James Gruntz', url: 'https://www.jamesgruntz.com' },
     { name: 'Marlin', url: 'https://marlinmusic.ch' },
     { name: 'Paula Mia', url: 'https://www.instagram.com/paula.mia/' },
+    { name: 'Anouchka Gwen', url: 'https://anouchkagwen.com' },
   ],
 
   /** Apps he publishes — shown in the Apps section, fed into structured data. */
